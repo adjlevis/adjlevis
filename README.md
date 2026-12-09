@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff0080,50:7928ca,100:00d4ff&height=200&section=header&text=adjlevis&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38" alt="adjlevis" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00D4FF&center=true&vCenter=true&width=650&lines=OpenWrt+%7C+N1+%7C+U-Boot+%7C+Armbian;N1-immortalwrt+%E2%98%85+18+%7C+ImmortalWrt+%E4%BA%91%E7%BC%96%E8%AF%91;Router+%7C+TV+%7C+%E5%AF%BC%E8%88%AA)](https://github.com/adjlevis)
+<p align="center">OpenWrt · N1 · U-Boot · Armbian · ImmortalWrt 云编译</p>
 
 ![Repos](https://img.shields.io/badge/Repos-55-ff0080?style=flat-square)
 ![Top Star](https://img.shields.io/badge/Top_Star-N1--immortalwrt_%E2%98%85_18-7928ca?style=flat-square)
