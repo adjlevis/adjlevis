@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220">
+  <rect width="1200" height="220" fill="#ffffff"/>
+  <text x="600" y="96" font-family="'Comic Sans MS', 'Chalkboard SE', cursive" font-size="56" font-weight="700" fill="#1f2937" text-anchor="middle">adjlevis ✏️</text>
+  <text x="600" y="140" font-family="'Comic Sans MS', 'Chalkboard SE', cursive" font-size="24" fill="#6b7280" text-anchor="middle">OpenWrt ~ N1 ~ U-Boot ~ Armbian ~ 每天都在折腾 ~</text>
+  <path d="M 320 168 Q 380 158 440 168 T 560 168 T 680 168 T 800 168 T 880 168" fill="none" stroke="#f59e0b" stroke-width="4" stroke-linecap="round" stroke-dasharray="1 12"/>
+  <text x="180" y="70" font-family="'Comic Sans MS', cursive" font-size="32" fill="#f59e0b">★</text>
+  <text x="1000" y="60" font-family="'Comic Sans MS', cursive" font-size="28" fill="#00d9ff">✦</text>
+  <text x="1020" y="180" font-family="'Comic Sans MS', cursive" font-size="28" fill="#ff6b9d">♥</text>
+</svg>
