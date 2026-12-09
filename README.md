@@ -1,26 +1,23 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,100:374151&height=180&section=header&text=adjlevis&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38" alt="adjlevis" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff0080,50:7928ca,100:00d4ff&height=200&section=header&text=adjlevis&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38" alt="adjlevis" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=22C55E&center=true&vCenter=true&width=650&lines=OpenWrt+%7C+N1+%7C+U-Boot+%7C+Armbian;ImmortalWrt+%E4%BA%91%E7%BC%96%E8%AF%91+%7C+%E8%87%AA%E5%8A%A8%E4%BF%9D%E6%B4%BB;Router+%7C+TV+%7C+%E5%AF%BC%E8%88%AA)](https://github.com/adjlevis)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00D4FF&center=true&vCenter=true&width=650&lines=OpenWrt+%7C+N1+%7C+U-Boot+%7C+Armbian;N1-immortalwrt+%E2%98%85+18+%7C+ImmortalWrt+%E4%BA%91%E7%BC%96%E8%AF%91;Router+%7C+TV+%7C+%E5%AF%BC%E8%88%AA)](https://github.com/adjlevis)
 
-![Repos](https://img.shields.io/badge/Repos-55-111827?style=flat-square)
-![Top Star](https://img.shields.io/badge/Top_Star-N1--immortalwrt_%E2%98%85_18-22c55e?style=flat-square)
-![OpenWrt](https://img.shields.io/badge/OpenWrt-ImmortalWrt-6366f1?style=flat-square)
-![Shell](https://img.shields.io/badge/Shell-11_repos-4ade80?style=flat-square)
+![Repos](https://img.shields.io/badge/Repos-55-ff0080?style=flat-square)
+![Top Star](https://img.shields.io/badge/Top_Star-N1--immortalwrt_%E2%98%85_18-7928ca?style=flat-square)
+![OpenWrt](https://img.shields.io/badge/OpenWrt-ImmortalWrt-00d4ff?style=flat-square)
+![Shell](https://img.shields.io/badge/Shell-11_repos-ff6b35?style=flat-square)
 
 </div>
 
-## 📊 Dashboard
+## ⚡ About Me
 
-| 指标 | 数值 |
-| --- | --- |
-| 公开仓库 | **55** |
-| 最高 Star 项目 | **N1-immortalwrt · ⭐ 18** |
-| 主力语言 | **Shell · 11 个仓库** |
-| 其他语言 | JavaScript 6 · HTML 3 · Python 3 |
+**adjlevis** — 折腾 OpenWrt、N1、U-Boot 和 Armbian。
 
-## 🚀 Featured Projects
+能云编译的固件，就不在本地折腾。
+
+## 🔥 Featured Projects
 
 | 项目 | 介绍 |
 | --- | --- |
@@ -37,7 +34,7 @@
 
 <div align="center">
 
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=adjlevis&theme=default&hide_border=true)](https://github.com/adjlevis)
+[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=adjlevis&theme=radical&hide_border=true)](https://github.com/adjlevis)
 
 </div>
 
@@ -45,7 +42,7 @@
 
 <div align="center">
 
-[![Tech Stack](https://skillicons.dev/icons?i=shell,python,js,html,docker,git,linux&theme=light)](https://github.com/adjlevis)
+[![Tech Stack](https://skillicons.dev/icons?i=shell,python,js,html,docker,git,linux&theme=dark)](https://github.com/adjlevis)
 
 </div>
 
@@ -53,6 +50,6 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,100:374151&height=100&section=footer" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff0080,50:7928ca,100:00d4ff&height=100&section=footer" alt="" />
 
 </div>
